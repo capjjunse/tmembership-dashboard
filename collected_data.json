@@ -1,13 +1,12 @@
 {
-  "collected_at": "2026.12.01 16:26",
+  "collected_at": "2026.12.08 11:07",
   "trend": {
-    "collected_at": "2026.12.01 16:26",
+    "collected_at": "2026.12.08 11:07",
     "period": {
-      "start": "2026-08-31",
-      "end": "2026-11-30"
+      "start": "2026-09-07",
+      "end": "2026-12-07"
     },
     "labels": [
-      "8/31",
       "9/07",
       "9/14",
       "9/21",
@@ -20,10 +19,10 @@
       "11/09",
       "11/16",
       "11/23",
-      "11/30"
+      "11/30",
+      "12/07"
     ],
     "skt": [
-      7.7,
       8.1,
       6.4,
       5.2,
@@ -36,10 +35,10 @@
       5.4,
       4.6,
       4.6,
-      0.9
+      7.1,
+      1.4
     ],
     "kt": [
-      10.2,
       6.9,
       7.4,
       8.0,
@@ -52,10 +51,10 @@
       7.9,
       7.4,
       8.0,
-      1.9
+      12.5,
+      1.2
     ],
     "lgu": [
-      46.9,
       77.9,
       78.9,
       22.7,
@@ -68,7 +67,8 @@
       100,
       50.3,
       24.9,
-      0.3
+      12.5,
+      16.8
     ]
   },
   "news": {
@@ -113,6 +113,13 @@
     "lgu": [
       {
         "carrier": "lgu",
+        "title": "\"경품·먹거리·문화 혜택 모였다\" 이통 3사, 연말 고객 프로모션 확대",
+        "url": "https://www.itdaily.kr/news/articleView.html?idxno=243463",
+        "date": "2026-12-04",
+        "summary": "LG유플러스는 멤버십 프로그램 '유플투쁠'을 통해 먹거리·쇼핑·여가 혜택을 제공한다. 오는 14일부터 18일까지 진행하는 '플러스 위크'에는 배달의민족을 통한 자담치킨 주문 시 최대 9500원 할인, 스타벅스... "
+      },
+      {
+        "carrier": "lgu",
         "title": "여신티켓·LG유플러스 멤버십 협업… 상시 할인 이어 ‘유플투쁠’ 참여",
         "url": "https://n.news.naver.com/mnews/article/029/0003060800?sid=105",
         "date": "2026-11-24",
@@ -138,64 +145,57 @@
         "url": "https://www.thebigdata.co.kr/view.php?ud=2026112409585053526cf2d78c68_23",
         "date": "2026-11-24",
         "summary": "뷰티 의료 정보 플랫폼 ‘여신티켓’을 운영하는 패스트레인(대표 손승우)이 24일 LG유플러스의 멤버십 프로그램 ‘유플투쁠’에 참여해 U+ 멤버십 고객에게 최대 5만원 할인 쿠폰팩을 제공한다고 밝혔다. 유플투쁠은... "
-      },
-      {
-        "carrier": "lgu",
-        "title": "유플투쁠, 할인을 넘어 경험으로 … U+멤버십 고객가치 혁신",
-        "url": "https://n.news.naver.com/mnews/article/009/0005767712?sid=101",
-        "date": "2026-11-23",
-        "summary": "함께하는 멤버십으로 확장하고 있다. 특히 2024년 선보인 '유플투쁠'은 매월 새로운 브랜드와 차별화된 혜택을 제공하며 U+멤버십의 대표 월간 프로그램으로 자리 잡았다. 유플투쁠은 2024년 4월 출시 이후 올해... "
       }
     ]
   },
   "sentiment": {
     "skt": [
       {
+        "source": "네이버카페(대전 / 세종 부동산 풍향계)",
+        "title": "앤텔레콤 엘지 케이티 선불폰 셀프 개통 방법 요금제",
+        "url": "https://cafe.naver.com/boodongsan0114/337628",
+        "date": "",
+        "text": "선불유심 종류 및 구매처 T 바로유심(K망) 구매처 : CU, GS25, 이마트24, 세븐일레븐 가격 : 8,800원 민트색... 앤텔레콤 멤버십 앱 개통 순서 네이버 인증서 이용시 - 앤텔레콤 멤버십 K망 또는 L망 앱 설치 - 신규개통... "
+      },
+      {
+        "source": "네이버카페(돈세연 ★ 돈되는 세상물정 연구소)",
+        "title": "군인 체크카드 비교 나라사랑카드 신한 IBK 하나 혜택 조건 차이점 정리",
+        "url": "https://cafe.naver.com/smartmoneylab/71",
+        "date": "",
+        "text": "편의점은 GS25, emart24, CU 세 곳에서 10% 청구할인이 된다. 전월 이용 실적이 8만원 이상이면 건당 최대 1천원... GS POP 서비스, 해피포인트, CJ ONE, 아모레퍼시픽 뷰티포인트, LG전자 나라사랑카드 전용 멤버십까지 5개... "
+      },
+      {
+        "source": "네이버카페(PC초보 컴퓨터 문제해결 카페-이젠 부르지말고 직접고치자!)",
+        "title": "12월 장보기 및 쇼핑 전 참고할 만한 5대 인기 브랜드의 주요 할인 행사",
+        "url": "https://cafe.naver.com/dowajo/1619812",
+        "date": "",
+        "text": "3. GS25 (초특갓세일) 행사 기간: 12월 1일 ~ 12월 15일 주요 할인 품목 및 조건: 지정 제로음료 1+1: 칠성사이다... 배스킨라빈스 (T멤버십 제휴 할인) 행사 기간: 12월 1일 ~ 12월 31일 주요 혜택 및 조건: 쿼터 사이즈 구매... "
+      },
+      {
         "source": "네이버카페(톡톡차 건강식품)",
-        "title": "12/1 꿀정보",
-        "url": "https://cafe.naver.com/talktalktea/254",
+        "title": "12/4 꿀정보",
+        "url": "https://cafe.naver.com/talktalktea/262",
         "date": "",
-        "text": "com/f-e/cafes/31205851/articles/111146 • KT멤버십 선착 10만명 — 메가커피 500원 할인권 3장 https://cafe.naver.com/f-e/cafes/31205851/articles/111352 • ktm 쿠팡캐시 1,000원 (12/1부터 선착) 쿠팡캐시... "
-      },
-      {
-        "source": "네이버카페(월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산))",
-        "title": "[히응히읗] 4인가구 한달 80만원 살기 / 롯데마트제타 / 대상웰라이프 / 동원....",
-        "url": "https://cafe.naver.com/onepieceholicplus/6248321",
-        "date": "",
-        "text": "900g 인데 T 멤버십 쿠폰쓰고 하면 생고기 사는거보다 오히려 쌀지도..? ㅎㅎㅎ 그냥 삶는게 더... 5만원 - 이투스 바나나우유 - gs25X국민은행 gs 모상 5만원 - 당근 26,470원 * 11월 마감 [ 수입 ] 이번달에도... "
-      },
-      {
-        "source": "네이버카페(정가를 거부하는 사람들 (알뜰폰, 절약, 재테크))",
-        "title": "Gs25브뽑&CU퍼플로 비상식량 구매했습니다",
-        "url": "https://cafe.naver.com/wjdrkrjqn/225265",
-        "date": "",
-        "text": "네이버브뽑으로 5천원대 처음 당첨되었는데, GS25 네이버페이 결제 이벤트가 마땅한게 없어서 1+1, 2+1으로 10개 품목 개당 400원에 비상식량 구매하고 CU퍼플로 원이 도시락 2개 구매했네요 우패나 T멤버십은 없어서... "
-      },
-      {
-        "source": "네이버카페(국내 최대 기아 모닝 동호회,전 세대 모닝에 대한 정보가 가득^^)",
-        "title": "주말 선불폰 개통, 토요일 일요일 편의점 유심으로 셀프 신청하는 방법",
-        "url": "https://cafe.naver.com/morningjjang/1985333",
-        "date": "",
-        "text": "CU, GS25, 세븐일레븐, 이마트24 ✓ LG망: 모두의 유심 원칩 8,800원.... 카카오, T O S S , PASS, 국민, 신한 중 신청 화면에 나오는 수단을 고릅니다. 웹에는 앱용 대리점코드를 넣지 않아요. 5. 앤텔레콤 멤버십 앱에서... "
+        "text": "네이버 아모레몰 멤버십플러스 1개월 무료 + 3,900P 즉시적립 - 등록하면 3,900포인트 바로 들어오고, 결제 안 되게 바로 해지예약까지 걸어두면 됨 https://cafe.naver.com/postmore/112200 (해지 예약... "
       },
       {
         "source": "theqoo",
-        "title": "더쿠 - 📢 2026 야구방 인구조사 결과 📊",
-        "url": "https://theqoo.net/kbaseball/4143539666",
+        "title": "더쿠 - [펌]티아라 효민(박선영)금옥연합 총정리",
+        "url": "https://theqoo.net/square/405454850",
         "date": "",
-        "text": "✏️인구조사글 https://theqoo.net/kbaseball/4119513585 ✏️각종 오타 모두 반영함 (죽지도 않고 돌아온 가아) ✏️참여해주는 모든 동사로마들 고마움! 매년 보면 알겠지만 성적따라 구단의 이런저런... "
+        "text": "http://img.theqoo.net/BducS http://img.theqoo.net/dVKdm http://img.theqoo.net/BmeCB http://img.theqoo.net/tZChw http://img.theqoo.net/lSbnF http://img.theqoo.net/RyhOh http://img.theqoo.net... "
+      },
+      {
+        "source": "theqoo",
+        "title": "더쿠 - 그동안 이지영이 현우진 인강강사 비율 깎아달라고 원장한테 울면서 전....",
+        "url": "https://theqoo.net/square/1497321044",
+        "date": "",
+        "text": "https://img.theqoo.net/QAlcG 이지영한테 ㄱㅂ라고 하고나서 욕먹으니까 인스타에 올린 글 https://img.theqoo.net/UTpRy https://img.theqoo.net/ShpeS https://img.theqoo.net/rnudq https://img.theqoo.net/JzhWl 인스타로... "
       },
       {
         "source": "theqoo",
         "title": "더쿠 - 5점 리뷰 블랙리스트 + 인스타에 박제한 커리집 사장",
         "url": "https://theqoo.net/square/2328740146",
-        "date": "",
-        "text": ""
-      },
-      {
-        "source": "theqoo",
-        "title": "더쿠 - 💜💚 태태방 뷔(V) 가이드 🐯🐻 241218 Ver. 💚💜",
-        "url": "https://theqoo.net/btsv/3154142320",
         "date": "",
         "text": ""
       },
@@ -215,54 +215,54 @@
       },
       {
         "source": "dcinside",
-        "title": "윤서인 - 디시위키",
-        "url": "https://wiki.dcinside.com/wiki/%EC%9C%A4%EC%84%9C%EC%9D%B8",
+        "title": "빼애액 - 디시위키",
+        "url": "https://wiki.dcinside.com/wiki/%EB%B9%BC%EC%95%A0%EC%95%A1",
         "date": "",
         "text": ""
       }
     ],
     "kt": [
       {
-        "source": "네이버카페(맘이베베 (핫딜, 육아, 놀이))",
-        "title": "KT 멤버쉽)스타벅스 아이스 아메리카노 1+1쿠폰",
-        "url": "https://cafe.naver.com/skybluezw4rh/15046960",
+        "source": "네이버카페(생활의 달인 · 역대가 특가)",
+        "title": "KT멤버십 12월 달.달.혜택 — 파리바게뜨·뚜레쥬르 4,000원·도미노 50% (12/1~12/....",
+        "url": "https://cafe.naver.com/goosehotdeal/102",
         "date": "",
-        "text": "https://ktmembership.page.link/fWAHg9iSog1tSCfW7"
+        "text": "(제휴 링크 없음) KT멤버십 12월 달.달.혜택입니다. 12월 1일부터 31일까지, 평일·주말 상관없이 쓸 수... 스타벅스 랜덤 쿠폰도 10만장 풀립니다(아메리카노·자바칩 프라푸치노 1+1 등). 공연·전시도 최대 50... "
       },
       {
-        "source": "네이버카페(핫딜맘 놀이터)",
-        "title": "kt 달달혜택 받으세요",
-        "url": "https://cafe.naver.com/hotdealplayground/545772",
+        "source": "네이버카페(피부관리 연구소 (남성피부 여성피부 트러블 여드름 남자피부))",
+        "title": "디즈니 플러스 할인받는 방법과 가입 전 살펴볼 결제 혜택",
+        "url": "https://cafe.naver.com/gldhtl5102154/1533",
         "date": "",
-        "text": "연말인데 크게 달달하지 않는 혜택이네요 스벅 아메리카노 1+1 선착 10만명이니 요거부터 받으세요~~ https://ktmembership.page.link/HaQLuK9UMxzxrc326"
+        "text": "KT에는 매월 스타벅스 아메리카노 한 잔을 제공하는 상품이 있습니다. 2026년 12월까지 적용되는 프로모션... 가격을 비교할 때는 일반 개인 멤버십과 공유 계정이 서로 다른 상품이라는 점을 구분해야 합니다.... "
       },
       {
-        "source": "네이버카페(신커 [ 신도림커뮤니티])",
-        "title": "KT 달달혜택 챙기셔요",
-        "url": "https://cafe.naver.com/wooseongapt/552522",
+        "source": "네이버카페(동작맘스쿨)",
+        "title": "[12월 혜택] KT 멤버십 '달.달.혜택' 총정리 — 파바·뚜레쥬르 4천원 할인·도....",
+        "url": "https://cafe.naver.com/djmomschools/359",
         "date": "",
-        "text": "1개 선택해서 받으셔요 스벅 받았는데 빵도 땡기는 ㅎ"
+        "text": "적용) · 스타벅스 아메리카노 톨(Tall) 1+1 쿠폰 (10만 장 한정) · KT멤버십 쇼핑라운지 연말 기획전 30,000원 이상 구매 시 5,000원 추가 할인 (최대 67% 할인) ■ 3. 12월 놀이공원·문화 제휴 (12/31까지)... "
       },
       {
-        "source": "네이버카페(검단/검단신도시맘/검암맘/인천맘/너나들이)",
-        "title": "KT 달달혜택",
-        "url": "https://cafe.naver.com/moms1004/1854511",
+        "source": "네이버카페([함부맘] 함께 부자되는 맘들)",
+        "title": "KT멤버십 혜택 생각보다 쏠쏠하네요",
+        "url": "https://cafe.naver.com/flqhs1233/30219",
         "date": "",
-        "text": "갈수록 kt 달달이 너무 성의가 없어요 실망입니다ㅠ 그나마 스벅1+1이 있어서 ㅎㅎ"
-      },
-      {
-        "source": "theqoo",
-        "title": "더쿠 - 📢 2026 야구방 인구조사 결과 📊",
-        "url": "https://theqoo.net/kbaseball/4143539666",
-        "date": "",
-        "text": "✏️인구조사글 https://theqoo.net/kbaseball/4119513585 ✏️각종 오타 모두 반영함 (죽지도 않고 돌아온 가아) ✏️참여해주는 모든 동사로마들 고마움! 매년 보면 알겠지만 성적따라 구단의 이런저런... "
+        "text": "스타벅스 아메리카노 1+1부터 도미노피자 50% 할인까지 생각보다 괜찮았어요. 스타벅스 쿠폰은 앱에 등록해... 빵 살 때도 뚜레쥬르나 파리바게뜨에서 1만원 구매시 4천원 할인받을 수 있는 쿠폰이 있어요 KT멤버십 혜택... "
       },
       {
         "source": "theqoo",
-        "title": "더쿠 - 늬들은 결혼하지마라 드립 원본.jpg",
-        "url": "https://theqoo.net/square/1001645562",
+        "title": "더쿠 - [펌]티아라 효민(박선영)금옥연합 총정리",
+        "url": "https://theqoo.net/square/405454850",
         "date": "",
-        "text": "https://img.theqoo.net/OYcbr 원본 그리고 2절3절하는 미친놈들 https://img.theqoo.net/yTMgy https://img.theqoo.net/WBIAe https://img.theqoo.net/pBVvJ https://img.theqoo.net/FhlXu"
+        "text": "http://img.theqoo.net/BducS http://img.theqoo.net/dVKdm http://img.theqoo.net/BmeCB http://img.theqoo.net/tZChw http://img.theqoo.net/lSbnF http://img.theqoo.net/RyhOh http://img.theqoo.net... "
+      },
+      {
+        "source": "theqoo",
+        "title": "더쿠 - 그동안 이지영이 현우진 인강강사 비율 깎아달라고 원장한테 울면서 전....",
+        "url": "https://theqoo.net/square/1497321044",
+        "date": "",
+        "text": "https://img.theqoo.net/QAlcG 이지영한테 ㄱㅂ라고 하고나서 욕먹으니까 인스타에 올린 글 https://img.theqoo.net/UTpRy https://img.theqoo.net/ShpeS https://img.theqoo.net/rnudq https://img.theqoo.net/JzhWl 인스타로... "
       },
       {
         "source": "theqoo",
@@ -287,26 +287,26 @@
       },
       {
         "source": "dcinside",
-        "title": "윤서인 - 디시위키",
-        "url": "https://wiki.dcinside.com/wiki/%EC%9C%A4%EC%84%9C%EC%9D%B8",
+        "title": "빼애액 - 디시위키",
+        "url": "https://wiki.dcinside.com/wiki/%EB%B9%BC%EC%95%A0%EC%95%A1",
         "date": "",
         "text": ""
       }
     ],
     "lgu": [
       {
+        "source": "네이버카페(갤럭시,아이폰,테크노마트성지,핸드폰시세표 [성지공장])",
+        "title": "12월에 폰 바꾸러 갔다가 \"혜택 많이 받았다\" 착각하고 돌아오는 사람들, 이....",
+        "url": "https://cafe.naver.com/thinkbro/42134",
+        "date": "",
+        "text": "① KT멤버십 12월 '달.달.혜택' (12/1~12/31) 베이커리: 파리바게뜨 1만 원 이상 구매 시 4,000원 할인 / 뚜레쥬르... LG유플러스: 중순 한 주만 노려도 반은 먹고 들어간다 ① 유플투쁠 PLUS WEEK (12월 14일~18일) 배달·치킨... "
+      },
+      {
         "source": "네이버카페(톡톡차 건강식품)",
         "title": "12/1 꿀정보",
         "url": "https://cafe.naver.com/talktalktea/254",
         "date": "",
         "text": "com/f-e/cafes/31205851/articles/111340 • 11번가 10분러쉬 (오전 10시) 파리바게뜨 NO.1 우유식빵... 굿딜 — 파리바게뜨 20% (~12/7) 1일 1회, 최대 5,000원(2.5만원 결제 시). 상품권 분류라... "
-      },
-      {
-        "source": "네이버카페(● 짠돌이카페 ● 짠돌이부자되기(재테크,절약,보험료줄이기))",
-        "title": "오늘까지 유플 쿠폰들 팔아요",
-        "url": "https://cafe.naver.com/engmstudy/3220323",
-        "date": "",
-        "text": "공차 700 멕시카나 만원 할인 1000 파리바게트 만원할인 1000 팔아요"
       },
       {
         "source": "네이버카페(중고나라)",
@@ -317,31 +317,31 @@
       },
       {
         "source": "네이버카페(월급쟁이 재테크 연구 (예금,적금,절약,보험,주식,ETF,부동산))",
-        "title": "유플투플 파리바게트 2만원이상 만원할인쿠폰 구해요",
-        "url": "https://cafe.naver.com/onepieceholicplus/6246973",
+        "title": "[판매] 유플투쁠 땡겨요x파리바게뜨 8천원 할인권 (최소 2만원 주문)",
+        "url": "https://cafe.naver.com/onepieceholicplus/6245082",
         "date": "",
-        "text": "1000원 아래로 구해요 가격 알려주세요"
+        "text": "천원에 쿠폰 팝니다 :)"
       },
       {
         "source": "theqoo",
-        "title": "더쿠 - 진짜 맛있는 파리바게뜨 치즈스틱 영업.jpg",
-        "url": "https://theqoo.net/square/2037236941",
+        "title": "더쿠 - 5점 리뷰 블랙리스트 + 인스타에 박제한 커리집 사장",
+        "url": "https://theqoo.net/square/2328740146",
         "date": "",
-        "text": "https://img.theqoo.net/EOfsf 이렇게 생겼음 https://img.theqoo.net/FLnIh https://img.theqoo.net/UcQUX https://img.theqoo.net/aQClx https://img.theqoo.net/rYOcB 조금 달콤+짭짤+☆☆☆☆쫀득☆☆☆☆한 맛임 깨찰빵처럼... "
+        "text": ""
       },
       {
         "source": "theqoo",
-        "title": "더쿠 - 📢 2026 야구방 인구조사 결과 📊",
-        "url": "https://theqoo.net/kbaseball/4143539666",
+        "title": "더쿠 - 각 택배사별 특징.jpg",
+        "url": "https://theqoo.net/square/2904624002",
         "date": "",
-        "text": "✏️인구조사글 https://theqoo.net/kbaseball/4119513585 ✏️각종 오타 모두 반영함 (죽지도 않고 돌아온 가아) ✏️참여해주는 모든 동사로마들 고마움! 매년 보면 알겠지만 성적따라 구단의 이런저런... "
+        "text": ""
       },
       {
         "source": "theqoo",
-        "title": "더쿠 - 40대가 파리바게트 알바 3일 한 중기",
-        "url": "https://theqoo.net/review/2598844517",
+        "title": "더쿠 - 구조당한 핫도그",
+        "url": "https://theqoo.net/square/4329587907",
         "date": "",
-        "text": "5배로 해야한다고 함 내가 포장한 빵들을 팔아도 되는걸까 생각이 듬 옥수수타르트 가운데 눌렸는데 비밀임 프렌치 마늘 바게트랑 마늘모닝바게뜨랑 다르다는걸 오늘알았는데 비밀임 잘못찍은적은 없지만 어쨌든... "
+        "text": "핫도그는 솔부엉이 큰 새는 수리부엉이"
       },
       {
         "source": "dcinside",
@@ -359,8 +359,8 @@
       },
       {
         "source": "dcinside",
-        "title": "윤서인 - 디시위키",
-        "url": "https://wiki.dcinside.com/wiki/%EC%9C%A4%EC%84%9C%EC%9D%B8",
+        "title": "빼애액 - 디시위키",
+        "url": "https://wiki.dcinside.com/wiki/%EB%B9%BC%EC%95%A0%EC%95%A1",
         "date": "",
         "text": ""
       }
